@@ -1,10 +1,5 @@
 # Setting Up the Network
 
-## configuring rw01
-
-> This is the "road warrior" machine
-
-first thing to do is update the network config and give it an IP
 
 The IPs are as follows:
 
@@ -22,3 +17,8 @@ The IPs are as follows:
 | mgmt02 (windows) |  |  |  | 172.16.200.11/28 |
 | ca |  |  |  | 172.16.200.12/28 | 
      
+## configuring rw01
+
+> This is the "road warrior" machine
+
+first thing to do is update the network config and give it an IP
