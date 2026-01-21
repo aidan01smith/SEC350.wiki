@@ -22,3 +22,29 @@ The IPs are as follows:
 > This is the "road warrior" machine
 
 first thing to do is update the network config and give it an IP
+- since it is debian based, we used netplan. Pretty simple and I have done this before so no need to mark it here.
+- after that, I tested connectivity and it works for the default gateway given in the lab instructions for accessing champlain.edu
+
+
+## configuring fw01
+
+> vyos box being used as a routher this week nad a firewall in later weeks
+
+### setting the hostname
+```bash
+configure
+set system host-name fw1-yourname
+commit
+save
+exit
+```
+
+### setting the description of each interface 
+```bash
+configure
+set interfaces ethernet eth0 description SEC350-WAN
+commit
+save
+exit
+```
+
