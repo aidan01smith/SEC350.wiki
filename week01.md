@@ -48,3 +48,20 @@ save
 exit
 ```
 
+### setting an IP for an interface
+```bash
+configure
+set interfaces ethernet ethX address IPADDRESS/MASK
+commit
+save
+```
+
+## configuring the DNS and the gateway of the router
+```bash
+configure
+# 10.0.17.2 is the gateway for the class
+set protocols static route 0.0.0.0/0 next-hop 10.0.17.2 
+set system name-server 10.0.17.2
+commit
+save
+```
