@@ -105,3 +105,4 @@ it should output with this on log01
 <img width="718" height="159" alt="image" src="https://github.com/user-attachments/assets/23516df9-0309-4852-b306-f414c2e663e6" />
 
 
+# Network Diagram
