@@ -65,3 +65,43 @@ set system name-server 10.0.17.2
 commit
 save
 ```
+
+## Accessing DMZ From rw01
+
+> omg make sure you use netplan for configuration cuz like it did not wanna work for networkmanager because the interface wasn't managed by it. 
+
+netplan config:
+
+<img width="384" height="210" alt="image" src="https://github.com/user-attachments/assets/af496233-7322-4467-846c-135e6d0fc889" />
+
+you should be able to access a webserver on web01 from that
+
+# rsyslog on log01
+
+> this is gonna be important for the future
+
+**make sure to uncomment these lines in /etc/rsyslog.conf**
+
+<img width="482" height="144" alt="image" src="https://github.com/user-attachments/assets/9dc071c1-b9a8-4808-8b13-e806fc71778e" />
+
+1. install rsyslog via package manager
+2. configure firewall so it can make sure the port 514/tcp and /udp are being transmitted 
+
+<img width="411" height="18" alt="image" src="https://github.com/user-attachments/assets/1c40038a-229e-4ee1-8234-6e87008fd8ff" />
+
+3. have rsyslog installed on the other box you are testing (web01 in this case) 
+4. make and configure the /etc/rsyslog.d conf file in web01 (sec350.conf in this case) - it is literally one line 
+
+<img width="205" height="21" alt="image" src="https://github.com/user-attachments/assets/39de6334-df38-446f-ae56-25926d49eea1" />
+
+5. test the connections after restarting the service
+
+<img width="450" height="25" alt="image" src="https://github.com/user-attachments/assets/411250aa-ff83-40b1-9a39-a8477ed92446" />
+
+<img width="529" height="19" alt="image" src="https://github.com/user-attachments/assets/5030e569-bffd-4978-a074-cdd6c643c48c" />
+
+it should output with this on log01
+
+<img width="718" height="159" alt="image" src="https://github.com/user-attachments/assets/23516df9-0309-4852-b306-f414c2e663e6" />
+
+
