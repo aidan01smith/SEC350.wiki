@@ -66,6 +66,19 @@ commit
 save
 ```
 
+
+## updating NAT rules on fw01 (why were these not in here before)
+```bash 
+configure
+set nat source rule 10 description "NAT FROM DMZ to WAN"
+set nat source rule 10 outbound-interface name eth0
+set nat source rule 10 source address 172.16.50.0/29
+set nat source rule 10 translation address masquerade
+commit
+save
+```
+
+
 ## Accessing DMZ From rw01
 
 > omg make sure you use netplan for configuration cuz like it did not wanna work for networkmanager because the interface wasn't managed by it. 
