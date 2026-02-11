@@ -28,3 +28,25 @@ set service dns forwarding system (should already be on)
 commit 
 save 
 ```
+
+## logger test
+
+wget this file in your /etc/rsyslog.d/ directory:
+
+https://raw.githubusercontent.com/gmcyber/sec350-share/main/03-sec350.conf
+
+restart rsyslog
+
+> I had to create the remote-syslog directory in /var/log/remote-syslog but that may have been a skill issue to begin with
+
+create a logging event from the previous lab:
+
+```bash
+
+# on web01:
+logger -t sec-350 test web01tolog01 custom rsyslog config [your name]
+
+# on log01:
+ls -lR --color /var/log/remote-syslog/
+cat /var/log/remote-syslog/web01-[yourname]/[log file name]
+```
