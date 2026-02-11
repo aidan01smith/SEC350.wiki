@@ -1,5 +1,7 @@
 # Segmentation and Start of Wazuh
 
+<img width="385" height="442" alt="image" src="https://github.com/user-attachments/assets/5d4a4a4a-834a-4d87-8a10-9558b12f8db1" />
+
 ## making new nat rule 30 from mgmt to wan
 > always pretty much the same configs from previous labs. I should script this
 
