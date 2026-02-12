@@ -47,3 +47,15 @@ set protocols rip interface eth0
 #share routes to the management network
 set protocols rip network '172.16.200.0/28'
 ```
+
+
+DO NOT FORGET TO SET NAT ON FW-MGMT
+
+```bash
+set nat source rule 30 description "mgmt-lan"
+set nat source rule 30 outbound-interface name eth0
+set nat source rule 30 source address 172.16.200.0/28
+set nat source rule 30 translation address masquerade
+set service dns forwarding allow-from 172.16.200.0/28
+set system name-server 172.16.150.2
+```
