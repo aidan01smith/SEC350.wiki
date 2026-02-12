@@ -35,3 +35,15 @@ save
 
 ## rip on fw01 and fw-mgmt
 
+```bash
+
+# On fw01, enable RIP on eth2(LAN) and advertise the DMZ Network
+set protocols rip interface eth2
+#share routes to the DMZ
+set protocols rip network 172.16.50.0/29
+
+# On fw-mgmt, Enable RIP on eth0(LAN) and advertise the MGMT network
+set protocols rip interface eth0
+#share routes to the management network
+set protocols rip network '172.16.200.0/28'
+```
