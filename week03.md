@@ -19,6 +19,10 @@ save
 
 ## forwarding dns on new interfaces
 
+> gateway next-hop (static route) & name server to your FW01’s LAN interface address 
+set dns forwarding such that requests are allowed from your management subnet and management interface
+
+
 ```bash 
 set protocols static route 0.0.0.0/0 next-hop 172.16.150.2
 set system name-server 172.16.150.2
@@ -28,3 +32,6 @@ set service dns forwarding system
 commit 
 save
 ```
+
+## rip on fw01 and fw-mgmt
+
