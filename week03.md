@@ -60,6 +60,7 @@ set service dns forwarding allow-from 172.16.200.0/28
 set system name-server 172.16.150.2
 ```
 
+
 # delete syslog for fw01
 
 ```bash
