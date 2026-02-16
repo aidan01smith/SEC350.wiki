@@ -59,3 +59,12 @@ set nat source rule 30 translation address masquerade
 set service dns forwarding allow-from 172.16.200.0/28
 set system name-server 172.16.150.2
 ```
+
+# delete syslog for fw01
+
+```bash
+conf
+delete system syslog remote 172.16.50.5
+commit
+save
+```
