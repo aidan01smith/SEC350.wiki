@@ -70,6 +70,11 @@ commit
 save
 ```
 
+## configuration dump for vyos
+
+``` show configuration commands | grep -v "syslog global\|ntp\|login\|console\|config\|hw-id\|loopback\|conntrack" ```
+
+
 ```bash
 # fw-mgmt
 set interfaces ethernet eth0 address '172.16.150.3/24'
