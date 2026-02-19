@@ -21,3 +21,32 @@ commit
 save
 ```
 
+## firewalls for WAN and DMZ
+
+```bash
+set firewall ipv4 name WAN-to-DMZ default-action drop
+set firewall ipv4 name DMZ-to-WAN default-action drop
+set firewall ipv4 name WAN-to-DMZ default-log 
+set firewall ipv4 name DMZ-to-WAN default-log
+```
+
+### assigning firewalls to zones
+
+```bash
+set firewall zone WAN from DMZ firewall name DMZ-to-WAN 
+set firewall zone DMZ from WAN firewall name WAN-to-DMZ 
+commit
+save
+```
+
+> this should result in a failed ping from rw01 to web01
+
+<img width="620" height="101" alt="image" src="https://github.com/user-attachments/assets/3aebca8e-93f3-48b6-bcdc-446ae71f9b8c" />
+
+
+you can also monitor your firewall logs with a tail command (yaaay linux) and use a message simmilar to the one below:
+
+```bash
+tail -f /var/log/messages.1 | grep WAN
+```
+
