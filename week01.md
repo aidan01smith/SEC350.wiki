@@ -119,3 +119,5 @@ it should output with this on log01
 
 
 # Network Diagram
+<img width="1440" height="1144" alt="image" src="https://github.com/user-attachments/assets/a2fde9c2-7781-4d5f-a28b-4f4e264dfbd3" />
+
