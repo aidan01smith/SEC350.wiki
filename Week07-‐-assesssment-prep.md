@@ -1,5 +1,9 @@
 # Vyos command dump:
 
+> this is very necessary and I should come back to this
+
+## fw01
+
 ```bash
 show configuration commands | grep -v "syslog global\|ntp\|login\|console\|config\|hw-id\|loopback\|conntrack"
 set firewall ipv4 name DMZ-to-LAN default-action 'drop'
