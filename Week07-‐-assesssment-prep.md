@@ -144,8 +144,11 @@ set system name-server '172.16.150.2'
 set system option reboot-on-upgrade-failure '5'
 set system syslog local facility all level 'info'
 set system syslog local facility local7 level 'debug'
-
 ```
+
+
+***
+
 
 ## fw-mgmt
 
